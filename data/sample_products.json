@@ -1,0 +1,7 @@
+[
+  {"sku":"P001","name":"Samsung Galaxy A15","category":"phone","price":2800,"stock":15,"tags":["android","budget"],"specs":{"storage":"128GB","screen":"6.5 in","battery":"5000mAh"}},
+  {"sku":"P002","name":"Tecno Spark 10","category":"phone","price":2100,"stock":22,"tags":["android","budget"],"specs":{"storage":"128GB","screen":"6.6 in"}},
+  {"sku":"P003","name":"Cotton T-Shirt","category":"clothing","price":120,"stock":60,"tags":["casual","summer"],"specs":{"size":"M","colour":"Blue","material":"Cotton"}},
+  {"sku":"P004","name":"Running Shoes","category":"clothing","price":650,"stock":18,"tags":["sport"],"specs":{"size":"42","colour":"Black"}},
+  {"sku":"P005","name":"Rice 10kg","category":"grocery","price":280,"stock":40,"tags":["staple"],"specs":{"weight":"10kg","origin":"Zambia"}}
+]
